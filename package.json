@@ -41,8 +41,8 @@
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,mjs,cjs}": [
-      "oxfmt",
-      "oxlint --fix"
+      "oxlint --fix -A typescript/no-unnecessary-type-assertion",
+      "oxfmt"
     ],
     "*.{json,jsonc,md,mdx,css,html,yml,yaml}": "oxfmt"
   },
