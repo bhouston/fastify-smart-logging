@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "fastify": "^5.12.5",
-    "fastify-file-router": "^3.0.0",
+    "fastify-file-router": "^3.2.2",
     "fastify-log-filters": "workspace:*",
     "zod": "^4.6.7"
   },
