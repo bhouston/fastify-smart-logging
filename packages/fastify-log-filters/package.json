@@ -51,7 +51,7 @@
     "chalk": "^5.6.2",
     "fastify": "^5.12.5",
     "fastify-plugin": "^5.0.1",
-    "humanize-units": "^2.0.4"
+    "humanize-units": "^2.1.1"
   },
   "peerDependencies": {
     "fastify": "^5.0.0"
